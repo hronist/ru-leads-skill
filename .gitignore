@@ -1,0 +1,21 @@
+# Секреты и сессии
+.env
+*.session
+*.session-journal
+
+# Виртуальное окружение
+.venv/
+
+# Данные (генерируются локально)
+contacts_db.json
+leads_output.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
